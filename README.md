@@ -4,8 +4,8 @@ Notre village en 3D, à pied, à moto, à scooter, à vélo, en voiture ou en tr
 
 ## Installer le jeu
 
-- **Mac** : [télécharger pour Mac](https://github.com/paulbachmann13/la-bouilladisse-3d-jeu/releases/download/v0.11/La-Bouilladisse-3D-0.11-macOS.zip) (783 Mo)
-- **Windows** : [télécharger pour Windows](https://github.com/paulbachmann13/la-bouilladisse-3d-jeu/releases/download/v0.11/La-Bouilladisse-3D-0.11-Windows.zip) (761 Mo)
+- **Mac** : [télécharger pour Mac](https://github.com/paulbachmann13/la-bouilladisse-3d-jeu/releases/download/v0.12/La-Bouilladisse-3D-0.12-macOS.zip) (787 Mo)
+- **Windows** : [télécharger pour Windows](https://github.com/paulbachmann13/la-bouilladisse-3d-jeu/releases/download/v0.12/La-Bouilladisse-3D-0.12-Windows.zip) (766 Mo)
 
 **Sur Mac** : ouvrir le zip, glisser l'application dans le dossier Applications, puis l'ouvrir. Au premier lancement, le Mac la bloque car elle n'est pas validée par Apple : aller dans Réglages Système, Confidentialité et sécurité, puis « Ouvrir quand même ».
 
